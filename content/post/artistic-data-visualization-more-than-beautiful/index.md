@@ -1,5 +1,5 @@
 +++
-draft = true
+draft = false
 author = "矢崎裕一"
 title = "「美しい」では足りない──220作品と作り手12人から読むデータアートの設計"
 slug = "artistic-data-visualization-more-than-beautiful"

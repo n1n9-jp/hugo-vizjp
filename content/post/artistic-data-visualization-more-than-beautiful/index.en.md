@@ -1,10 +1,10 @@
 +++
-draft = true
+draft = false
 author = "Yuichi Yazaki"
-title = "\"Beautiful\" Is Not Enough: Reading the Design of Data Art from 220 Works and 12 Makers"
+title = "“Beautiful” Is Not Enough: Reading the Design of Data Art from 220 Works and 12 Makers"
 slug = "artistic-data-visualization-more-than-beautiful"
 date = "2026-12-14"
-description = "The most common design intent in data art is \"experiment.\" A paper that studied 220 works and 12 makers locates the difference from practical visualization not in beauty but in how the work communicates."
+description = "The most common design intent in data art is “experiment.” A paper that studied 220 works and 12 makers locates the difference from practical visualization not in beauty but in how the work communicates."
 categories = [
     "principle"
 ]
