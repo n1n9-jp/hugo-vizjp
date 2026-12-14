@@ -1,0 +1,10 @@
+# Vercel のビルドでだけ読む追加設定（vercel.json の buildCommand が --config で指定する）。
+# 画像のリサイズ結果と SCSS・TS の生成結果を、Vercel がビルド間で引き継ぐ .vercel/cache 以下に置く。
+# :cacheDir は buildCommand の --cacheDir で .vercel/cache/hugo に向けている。
+caches:
+    images:
+        dir: :cacheDir/images
+        maxAge: -1
+    assets:
+        dir: :cacheDir/assets
+        maxAge: -1

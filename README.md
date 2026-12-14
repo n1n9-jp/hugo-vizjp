@@ -14,6 +14,8 @@ hugo server
 - public フォルダ以下を Github へプッシュする
 - Vercel に自動で反映させる
 
+Vercel のビルドは、画像のリサイズ結果と SCSS・TS の生成結果を `.vercel/cache/hugo` に置き、次のビルドへ引き継ぐ（設定は `hugo.vercel.yaml` と `vercel.json` の `buildCommand`）。追加・変更した画像だけを処理するので、2回目以降のビルドが短くなる。キャッシュを捨てて作り直すときは、Vercel の Redeploy で「Use existing Build Cache」を外す。
+
 ## 新規記事の書き方（LLMO）
 
 既存記事の本文は改稿しない。これから書く記事だけ、次を守る。

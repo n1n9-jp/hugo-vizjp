@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "hugo",
-  "buildCommand": "hugo --gc --minify",
+  "buildCommand": "hugo --gc --minify --config hugo.yaml,hugo.vercel.yaml --cacheDir \"$PWD/.vercel/cache/hugo\"",
   "outputDirectory": "public",
   "build": {
     "env": {
