@@ -1,0 +1,53 @@
+{{- /*
+    チャート解説の冒頭（リード文の直後）に出す「サンプルで作ってみる」ボタン。
+    data/catalogue.yaml の item.try_sample を使う。try_sample があるのは、自社ツールでそのチャートが作れて、
+    そのチャートに合うサンプルがカタログ（app.dataviz.jp/catalog.json）にあるものだけ。
+    リンクは ツールの URL + ?data_url=<サンプルのファイル URL>。未ログインのお試し（プレビュー）でも、
+    共通の認証クライアントがサンプル置き場（app.dataviz.jp/data/）の URL だけは通す。
+    rawgraphs は、カタログの compatibleTools の最初の rawgraphs/<チャート> を選んで開く（URL でチャートは指定できない）。
+*/ -}}
+{{- $articleSlug := replaceRE "/$" "" .Slug -}}
+{{- /* ポーラー・エリア・チャートのように 1 記事に複数の item があるときは、try_sample のある最初の item を使う */ -}}
+{{- $items := where (where site.Data.catalogue.items "article_slug" $articleSlug) "try_sample" "!=" nil -}}
+{{- range first 1 $items -}}{{- with .try_sample -}}
+{{- $isEn := eq $.Language.Lang "en" -}}
+{{- $dataURL := .data_url -}}
+{{- $sampleName := .sample_name -}}
+{{- $toolName := .tool_name -}}
+{{- $note := .note -}}
+{{- if $isEn -}}
+    {{- $dataURL = .data_url_en | default .data_url -}}
+    {{- $sampleName = .sample_name_en | default .sample_name -}}
+    {{- $toolName = .tool_name_en | default .tool_name -}}
+    {{- $note = .note_en -}}
+{{- end -}}
+{{- /* Go の urlquery は空白を + にするので、%20 にそろえる（カタログの fileUrl と同じ表記で比べられるように） */ -}}
+{{- $href := printf "%s?data_url=%s" .url (replace (urlquery $dataURL) "+" "%20") -}}
+{{- if $isEn }}{{ $href = printf "%s&lang=en" $href }}{{ end -}}
+<aside class="vz-try" aria-label="{{ T "catalogue.try.aria" }}">
+    <a class="vz-try__button" href="{{ $href }}" target="_blank" rel="noopener"
+       data-try-sample data-page-slug="{{ $articleSlug }}" data-tool="{{ .tool }}">
+        <span class="vz-try__label">{{ T "catalogue.try.button" }}</span>
+        <span class="vz-try__arrow" aria-hidden="true">→</span>
+    </a>
+    <p class="vz-try__note">{{ T "catalogue.try.note" (dict "Tool" $toolName "Sample" $sampleName) }}</p>
+    {{- with $note }}<p class="vz-try__note">{{ . }}</p>{{ end }}
+</aside>
+<script>
+(() => {
+    const link = document.currentScript.previousElementSibling.querySelector("[data-try-sample]");
+    function record(event) {
+        if (event.type === "auxclick" && event.button !== 1) return;
+        if (typeof window.gtag === "function") {
+            window.gtag("event", "try_sample_click", {
+                source_site: "visualizing.jp",
+                page_slug: link.dataset.pageSlug,
+                tool: link.dataset.tool
+            });
+        }
+    }
+    link.addEventListener("click", record);
+    link.addEventListener("auxclick", record);
+})();
+</script>
+{{- end -}}{{- end -}}

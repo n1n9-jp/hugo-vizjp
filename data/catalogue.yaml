@@ -43,6 +43,15 @@ items:
   - network-flow
   weight: 870
   thumbnail: catalogue/alluvial-diagram.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-hate-crimes-ny
+    sample_name: "NYヘイトクライム"
+    sample_name_en: "Hate Crimes in New York"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Alluvial diagram - Hate crimes in New York.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Alluvial diagram - Hate crimes in New York.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -57,6 +66,15 @@ items:
   - network-connection
   weight: 810
   thumbnail: catalogue/arc-diagram.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-lannister-starck
+    sample_name: "ラニスター vs スターク 人物関係"
+    sample_name_en: "Lannister vs Stark Relationships"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Arc diagrams - Lannister vs Starck relationships.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Arc diagrams - Lannister vs Starck relationships.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -88,6 +106,15 @@ items:
   - comparison
   weight: 150
   thumbnail: catalogue/bar-chart.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-netflix-series
+    sample_name: "Netflixオリジナルシリーズ"
+    sample_name_en: "Netflix Original Series"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Bar chart - Netflix Original Series.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Bar chart - Netflix Original Series.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -108,6 +135,15 @@ items:
   - distribution-individual
   weight: 70
   thumbnail: catalogue/beeswarm-plot.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-ny-wages
+    sample_name: "NY職業別平均賃金"
+    sample_name_en: "NY Mean Wages"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Beeswarm plot - NY mean wages.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Beeswarm plot - NY mean wages.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -133,6 +169,17 @@ items:
   - distribution-summary
   weight: 20
   thumbnail: catalogue/box-andwhisker-plot.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-ny-weather
+    sample_name: "ニューヨークの天気"
+    sample_name_en: "Weather in New York"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Violin plot - Weather in New York.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Violin plot - Weather in New York.tsv"
+    note: "サンプルはバイオリン・プロットで開きます。チャートの一覧で「箱ひげ図」を選び直してください。"
+    note_en: "The sample opens as a violin plot. Choose “Boxplot” in the chart list."
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -150,6 +197,15 @@ items:
   - correlation
   weight: 270
   thumbnail: catalogue/bubble-chart.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-top50-movies
+    sample_name: "映画興行収入TOP50"
+    sample_name_en: "Top 50 Grossing Movies"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Bubble Chart - TOP 50 Groossing Movies.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Bubble Chart - TOP 50 Groossing Movies.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -187,6 +243,15 @@ items:
   - linear-cartesian
   weight: 500
   thumbnail: catalogue/bump-chart.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-milan-foreigners
+    sample_name: "ミラノの外国人居住者"
+    sample_name_en: "Foreign Residents in Milan"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Bump chart - Foreign residents in Milan.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Bump chart - Foreign residents in Milan.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -255,6 +320,15 @@ items:
   - network-connection
   weight: 840
   thumbnail: catalogue/chord-diagram.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-migration-flows
+    sample_name: "マクロエリア間の移住フロー"
+    sample_name_en: "Estimated Migration Flows Between Macro-areas"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Chord Diagram - Estimated migration flows between macro-areas.csv.csv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Chord Diagram - Estimated migration flows between macro-areas.csv.csv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -269,6 +343,16 @@ items:
   - area-geometry
   weight: 630
   thumbnail: catalogue/choropleth-map.png
+  try_sample:
+    tool: choropleth
+    tool_name: "コロプレス図"
+    tool_name_en: "Choropleth Map"
+    url: https://choropleth.dataviz.jp/japan/
+    sample_id: japan-fruit-production
+    sample_name: "都道府県別果物生産量"
+    sample_name_en: "Fruit Production by Prefecture"
+    data_url: "https://app.dataviz.jp/data/japan-fruit-production.csv"
+    data_url_en: "https://app.dataviz.jp/data/en/japan-fruit-production.csv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -286,6 +370,15 @@ items:
   - tree-nested
   weight: 790
   thumbnail: catalogue/circle-packing.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-populated-cities
+    sample_name: "人口の多い都市"
+    sample_name_en: "Most Populated Cities"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Circle Packing - Most populated cities.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Circle Packing - Most populated cities.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -354,6 +447,16 @@ items:
   - area-geometry
   weight: 650
   thumbnail: catalogue/continuous-cartogram.png
+  try_sample:
+    tool: cartogram
+    tool_name: "カルトグラム"
+    tool_name_en: "Cartogram"
+    url: https://cartogram.dataviz.jp/japan/
+    sample_id: japan-fruit-production
+    sample_name: "都道府県別果物生産量"
+    sample_name_en: "Fruit Production by Prefecture"
+    data_url: "https://app.dataviz.jp/data/japan-fruit-production.csv"
+    data_url_en: "https://app.dataviz.jp/data/en/japan-fruit-production.csv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -575,6 +678,15 @@ items:
   - comparison
   weight: 170
   thumbnail: catalogue/grouped-bar-chart.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-happiness-index
+    sample_name: "世界幸福度指数"
+    sample_name_en: "Happiness Index"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Multiset Barchart - Happiness Index.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Multiset Barchart - Happiness Index.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -612,6 +724,15 @@ items:
   - distribution-summary
   weight: 10
   thumbnail: catalogue/histogram.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: spotify-j-pop
+    sample_name: "Spotify J-Popトラック特徴量"
+    sample_name_en: "Spotify J-Pop Track Features"
+    data_url: "https://app.dataviz.jp/data/ja/spotify_j-pop.csv"
+    data_url_en: "https://app.dataviz.jp/data/spotify_j-pop.csv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -687,6 +808,15 @@ items:
   - linear-cartesian
   weight: 420
   thumbnail: catalogue/line-chart.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-riaa-music
+    sample_name: "音楽フォーマット別収益"
+    sample_name_en: "RIAA Music Format Revenues"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Line chart - RIAA Music format revenues.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Line chart - RIAA Music format revenues.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -800,6 +930,15 @@ items:
   - multivariate
   weight: 230
   thumbnail: catalogue/polar-area-chart-numeric.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-monthly-visitors
+    sample_name: "月別の来館者数"
+    sample_name_en: "Monthly Visitors"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Polar area chart - Monthly visitors.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Polar area chart - Monthly visitors.tsv"
   tools:
   - name: Vega Editor
     url: https://vega-editor.dataviz.jp/
@@ -861,6 +1000,15 @@ items:
   - multivariate
   weight: 220
   thumbnail: catalogue/radar-chart.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-fifa-players
+    sample_name: "FIFAサッカー選手"
+    sample_name_en: "FIFA Players"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Radar Chart - Fifa players.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Radar Chart - Fifa players.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -886,6 +1034,15 @@ items:
   - distribution-summary
   weight: 50
   thumbnail: catalogue/ridgeline-plot.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-monthly-temperatures
+    sample_name: "月別の気温"
+    sample_name_en: "Monthly Temperatures"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Ridgeline plot - Monthly temperatures.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Ridgeline plot - Monthly temperatures.tsv"
   tools:
   - name: Vega Editor
     url: https://vega-editor.dataviz.jp/
@@ -900,6 +1057,15 @@ items:
   - network-flow
   weight: 880
   thumbnail: catalogue/sankey-diagram.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-energy-flows
+    sample_name: "エネルギーフロー"
+    sample_name_en: "Energy Flows"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Sankey diagram - Energy flows.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Sankey diagram - Energy flows.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -956,6 +1122,15 @@ items:
   - cyclic-polar
   weight: 550
   thumbnail: catalogue/spiral-chart.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: jma-annual-temp-anomaly-japan
+    sample_name: "日本の年平均気温偏差"
+    sample_name_en: "Japan Annual Mean Temperature Anomaly"
+    data_url: "https://app.dataviz.jp/data/jma_annual_temp_anomaly_japan.csv"
+    data_url_en: "https://app.dataviz.jp/data/en/jma_annual_temp_anomaly_japan.csv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -970,6 +1145,15 @@ items:
   - comparison
   weight: 160
   thumbnail: catalogue/stacked-bar-chart-numeric.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-gdp-composition
+    sample_name: "GDP産業構成"
+    sample_name_en: "GDP Sector Composition"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Stacked barchart - GDP sector composition.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Stacked barchart - GDP sector composition.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -1015,6 +1199,15 @@ items:
   - linear-cartesian
   weight: 440
   thumbnail: catalogue/stream-graph.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-olympics-medals
+    sample_name: "オリンピックメダル"
+    sample_name_en: "Olympics Medals"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Streamgraph - Olympics Medals.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Streamgraph - Olympics Medals.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -1049,6 +1242,15 @@ items:
   - tree-juxtaposition
   weight: 770
   thumbnail: catalogue/sunburst.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-wine-aromas
+    sample_name: "ワインのアロマ"
+    sample_name_en: "Wine Aromas"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Sunburst - Wine Aromas.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Sunburst - Wine Aromas.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -1096,6 +1298,15 @@ items:
   - tree-nested
   weight: 780
   thumbnail: catalogue/treemaps.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-orchestra
+    sample_name: "オーケストラの編成"
+    sample_name_en: "Orchestra"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Treemap - Orchestra.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Treemap - Orchestra.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -1190,6 +1401,15 @@ items:
   - distribution-summary
   weight: 40
   thumbnail: catalogue/violin-plot.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-ny-weather
+    sample_name: "ニューヨークの天気"
+    sample_name_en: "Weather in New York"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Violin plot - Weather in New York.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Violin plot - Weather in New York.tsv"
   tools:
   - name: RAWGraphs2
     url: https://rawgraphs.dataviz.jp/
@@ -1204,6 +1424,15 @@ items:
   - breakdown
   weight: 120
   thumbnail: catalogue/waffle-chart.png
+  try_sample:
+    tool: rawgraphs
+    tool_name: "RAWGraphs2"
+    url: https://rawgraphs.dataviz.jp/
+    sample_id: rg-commuting-modes
+    sample_name: "通学手段"
+    sample_name_en: "Commuting Modes"
+    data_url: "https://app.dataviz.jp/data/rawgraphs/Waffle chart - Commuting modes.tsv"
+    data_url_en: "https://app.dataviz.jp/data/rawgraphs-en/Waffle chart - Commuting modes.tsv"
   tools: []
 - id: word-bubbie
   article_slug: word-bubble

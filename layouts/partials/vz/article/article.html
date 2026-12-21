@@ -4,6 +4,7 @@
 {{- $isPage := eq .Section "page" -}}
 <article class="vz-article{{ if $isPage }} vz-page{{ end }}">
     {{ partial "vz/article/header.html" . }}
+    {{ if not $isPage }}{{ partial "vz/article/try-sample.html" . }}{{ end }}
     {{ partial "vz/article/cover.html" . }}
     {{ if $hasTOC }}{{ partial "vz/article/toc-inline.html" $tocItems }}{{ end }}
     <div class="vz-article__main">
