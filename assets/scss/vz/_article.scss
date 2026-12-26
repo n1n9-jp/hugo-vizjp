@@ -190,6 +190,67 @@
     }
 }
 
+/* 「サンプルで作ってみる」：リード文の直後（アイキャッチの前）に出す試用ボタン */
+.vz-try {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+    max-width: 80rem;
+    margin: 0 0 4rem;
+
+    @media (max-width: 767px) {
+        margin-bottom: 2.8rem;
+    }
+}
+
+.vz-try__button {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.2rem;
+    min-height: 48px;
+    padding: 1.2rem 2.2rem;
+    border-radius: 999px;
+    background: var(--vz-accent);
+    color: var(--vz-bg);
+    font-size: 1.7rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+    &:hover {
+        color: var(--vz-bg);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    }
+
+    &:focus-visible {
+        outline: 3px solid var(--vz-ink);
+        outline-offset: 3px;
+    }
+
+    @media (max-width: 767px) {
+        width: 100%;
+        justify-content: space-between;
+        padding: 1.2rem 1.8rem;
+        font-size: 1.6rem;
+    }
+}
+
+.vz-try__arrow {
+    flex: none;
+    font-size: 1.2em;
+}
+
+.vz-try__note {
+    margin: 0;
+    font-size: 1.4rem;
+    line-height: 1.7;
+    color: var(--vz-ink-2);
+}
+
 .vz-article__main {
     max-width: 70rem;
     padding-top: 5.6rem;

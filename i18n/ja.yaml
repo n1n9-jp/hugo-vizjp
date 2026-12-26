@@ -125,6 +125,12 @@ catalogue.tools.description:
     other: データ可視化の道具箱では、ブラウザ上でこのチャートを作成できます。
 catalogue.tools.action:
     other: ツールを開く →
+catalogue.try.aria:
+    other: このチャートを試す
+catalogue.try.button:
+    other: このチャートをサンプルで作ってみる（登録不要）
+catalogue.try.note:
+    other: "{{ .Tool }}で、サンプル「{{ .Sample }}」を読み込んだ状態で開きます。自分のデータを使うには無料の登録が必要です。"
 
 # PR5 ホーム
 vz.home.eyebrow:

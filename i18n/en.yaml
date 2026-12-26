@@ -120,6 +120,12 @@ catalogue.tools.description:
     other: Create this chart in your browser with a tool from the Data Visualization Toolbox.
 catalogue.tools.action:
     other: Open tool →
+catalogue.try.aria:
+    other: Try this chart
+catalogue.try.button:
+    other: Make this chart with sample data (no sign-up)
+catalogue.try.note:
+    other: "Opens {{ .Tool }} with the sample “{{ .Sample }}” loaded. To use your own data, sign up for a free account."
 
 # PR5 home
 vz.home.eyebrow:
